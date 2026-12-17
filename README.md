@@ -16,3 +16,4 @@ Upload index.html, style.css, script.js and README.md to a public GitHub reposit
 
 ## Limitations
 This is an educational utility, not a network scanner. Address classification is not exhaustive. Password strength is a heuristic, not a breach check. No data is transmitted by the application.
+Live Demo: https://kalanaprabashara.github.io/NetPulse/
